@@ -1,0 +1,1578 @@
+[
+  {
+    "chunkId": "state_polity_01_macro_architecture",
+    "subtopicTitle": "Constitutional Architecture of States & The +89/+90 Mapping Rule",
+    "constitutionalAnchor": {
+      "articles": "Articles 152–237",
+      "part": "Part VI",
+      "amendments": "7th CAA 1956, J&K Reorganisation Act 2019"
+    },
+    "concept": {
+      "plainEnglishExplanation": "Part VI outlines state government institutions, mirroring the Union setup in Part V. A simple mathematical shortcut maps Union articles to State articles: add +89 to Union Articles 73–111 to get State Legislature Articles 162–200, and add +90 to Union Articles 112–123 to get State Financial and Ordinance Articles 202–213.",
+      "highYieldFacts": [
+        "Part VI structure: State Executive (Arts 153–167), State Legislature (Arts 168–212), High Courts (Arts 214–231), Subordinate Courts (Arts 233–237).",
+        "Article 152 defines 'State' for Part VI (originally excluded J&K, which was fully integrated via the J&K Reorganisation Act, 2019).",
+        "+89 Mapping examples: Art 79 (Parliament) + 89 = Art 168 (State Legislature); Art 81 (Lok Sabha) + 89 = Art 170 (Assembly); Art 100 (Quorum) + 89 = Art 189 (Quorum).",
+        "+90 Mapping examples: Art 112 (Union Budget) + 90 = Art 202 (State Budget); Art 123 (President Ordinance) + 90 = Art 213 (Governor Ordinance).",
+        "Seventh Schedule State List entries: Police (Entry 2), Public Health & Sanitation (Entry 6), Agriculture (Entry 14)."
+      ],
+      "exceptionsAndTraps": [
+        "Do not apply +89 to Budget and Ordinance articles (Articles 112–123 require +90).",
+        "State Executive strictly comprises Governor, CM, Council of Ministers, and Advocate General. It excludes High Court Judges and the State Election Commissioner."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_01_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "SSC CGL 26/09/2024 (1st Shift)",
+        "questionText": "Which of the following Articles and Parts of the Indian Constitution deal with the State Legislature?",
+        "options": [
+          "Articles 214 to 231 in Part VI",
+          "Articles 168 to 212 in Part VI",
+          "Articles 243 to 243-O in Part IX",
+          "Articles 79 to 122 in Part V"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Articles 168 to 212 in Part VI govern the constitution, composition, duration, and officers of the State Legislature.",
+        "distractorAnalysis": {
+          "0": "Articles 214–231 govern the High Courts in States.",
+          "2": "Articles 243–243O govern Panchayats under Part IX.",
+          "3": "Articles 79–122 govern the Union Parliament under Part V."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "part_vi_article_ranges",
+          "trapCategory": "range_confusion",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_01_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Recall (Mapping Rules)",
+        "questionText": "Find the INCORRECT mathematical article mapping between Union and State provisions:",
+        "options": [
+          "Article 79 (Parliament) + 89 = Article 168 (State Legislature)",
+          "Article 100 (Quorum in Parliament) + 89 = Article 189 (Quorum in State Legislature)",
+          "Article 112 (Annual Financial Statement) + 89 = Article 201 (Bills Reserved for President)",
+          "Article 123 (President's Ordinance) + 90 = Article 213 (Governor's Ordinance)"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The +89 rule ends at Article 111. For Articles 112–123, the +90 rule applies: Art 112 + 90 = Art 202 (State Annual Financial Statement).",
+        "distractorAnalysis": {
+          "0": "Correct application: 79 + 89 = 168.",
+          "1": "Correct application: 100 + 89 = 189.",
+          "3": "Correct application: 123 + 90 = 213."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "plus_89_plus_90_boundary",
+          "trapCategory": "mnemonic_boundary_violation",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_01_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "RRB NTPC UG 08/09/2025 (Morning)",
+        "questionText": "Assertion (A): Any constitutional amendment altering the distribution of legislative lists in the Seventh Schedule requires the consent of not less than half of the State Legislatures.\nReason (R): The Seventh Schedule is an entrenched federal provision protected under the proviso to Article 368(2).",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Under Article 368(2), amendments impacting federal structures (such as Lists I, II, III in the 7th Schedule) require a special majority in Parliament plus ratification by at least 50% of the State Legislatures.",
+        "distractorAnalysis": {
+          "1": "R directly provides the constitutional ground and justification for A.",
+          "2": "R is a factually correct restatement of the Article 368 proviso.",
+          "3": "A is factually accurate per constitutional procedure."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "federal_amendment_procedure_art368",
+          "trapCategory": "amendment_majority_type",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_01_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "RRB NTPC UG 12/08/2025 (Morning)",
+        "questionText": "Under the Seventh Schedule of the Indian Constitution, Police is placed under Entry 2 of the ________ List.",
+        "options": [
+          "Union",
+          "State",
+          "Concurrent",
+          "Residuary"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Police (Entry 2), Public Health & Sanitation (Entry 6), and Agriculture (Entry 14) are in List II (State List).",
+        "distractorAnalysis": {
+          "0": "The Union List includes defence, foreign affairs, railways, and currency.",
+          "2": "The Concurrent List includes criminal law, education, forests, and marriage.",
+          "3": "Residuary powers belong exclusively to the Union Parliament under Article 248."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "seventh_schedule_entries",
+          "trapCategory": "list_subject_confusion",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_02_governor_office_appointment",
+    "subtopicTitle": "The Governor: Constitutional Office, Appointment, Term & Conditions",
+    "constitutionalAnchor": {
+      "articles": "Articles 153–160, 361",
+      "part": "Part VI",
+      "amendments": "7th CAA 1956"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Governor is the titular and constitutional head of the State. Appointed directly by the President, the Governor holds office during presidential pleasure for a nominal 5-year tenure. By the 7th Amendment (1956), one individual can serve as Governor for two or more states simultaneously.",
+      "highYieldFacts": [
+        "Article 153: There shall be a Governor for each State (7th CAA 1956 allows one Governor for multiple States).",
+        "Article 155: Appointed by the President by warrant under hand and seal.",
+        "Article 156: Holds office during the pleasure of the President; can resign by writing to the President.",
+        "Article 157: Qualifications: Citizen of India and minimum 35 years of age.",
+        "Article 158: Cannot be an MP/MLA; emoluments cannot be diminished during tenure; shared cost if heading multiple states.",
+        "Article 159: Oath administered by the Chief Justice of the concerned High Court.",
+        "Article 361: Absolute personal immunity from criminal proceedings and arrest during term of office."
+      ],
+      "exceptionsAndTraps": [
+        "The President appoints the Governor (Art 155), but the Chief Justice of the High Court administers the oath (Art 159).",
+        "There is no security of tenure; removal does not require impeachment or stated grounds."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_02_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "SSC STENO 07/08/2025 (Morning)",
+        "questionText": "Which article of the Indian Constitution provides for the appointment of Governors in India?",
+        "options": [
+          "Article 170",
+          "Article 154",
+          "Article 155",
+          "Article 168"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 155 states that the Governor of a State shall be appointed by the President by warrant under his hand and seal.",
+        "distractorAnalysis": {
+          "0": "Article 170 deals with the composition of State Legislative Assemblies.",
+          "1": "Article 154 vests the executive power of the State in the Governor.",
+          "3": "Article 168 deals with the constitution of Legislatures in States."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_appointment_article",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_02_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Gubernatorial Tenure & Oath)",
+        "questionText": "Identify the statement containing a deliberate constitutional ERROR regarding the Governor:",
+        "options": [
+          "A Governor holds office during the pleasure of the President under Article 156.",
+          "The oath of office to the Governor is administered by the President of India under Article 159.",
+          "A person who has completed 35 years of age is eligible for appointment as Governor.",
+          "Under the 7th Constitutional Amendment 1956, the same person can be Governor of two or more States."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "The oath is administered by the Chief Justice of the concerned High Court (or the senior-most judge available), NOT the President (Article 159).",
+        "distractorAnalysis": {
+          "0": "Article 156(1) explicitly states tenure is subject to presidential pleasure.",
+          "2": "Article 157 establishes the 35-year age threshold.",
+          "3": "The 7th CAA 1956 added the dual-state governorship proviso to Article 153."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_oath_administrator",
+          "trapCategory": "appointing_vs_oath_authority",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_02_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "UPPCS PRE – 2024",
+        "questionText": "Assertion (A): According to the Constitution of India, the same person cannot function as the Governor of two or more States at the same time.\nReason (R): Article 153 of the Indian Constitution states that there shall be a Governor for each State.",
+        "options": [
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "(A) is false, but (R) is true",
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "(A) is true, but (R) is false"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Assertion (A) is false because the 7th Amendment Act, 1956 inserted a proviso to Article 153 allowing one person to be Governor of two or more states. Reason (R) is a correct textual quote of the main clause of Article 153.",
+        "distractorAnalysis": {
+          "0": "Assertion (A) is completely incorrect under prevailing constitutional law.",
+          "2": "Assertion (A) fails to account for the 7th CAA 1956.",
+          "3": "Assertion (A) is false."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "dual_state_governorship_7th_caa",
+          "trapCategory": "amendment_exception_oversight",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_02_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC GD 19/02/2025 (Morning)",
+        "questionText": "Under Article 157 of the Constitution of India, the minimum age required for appointment as a Governor is ________ years.",
+        "options": [
+          "25",
+          "30",
+          "35",
+          "40"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 157 sets the age requirement at 35 years (matching the President and Vice-President).",
+        "distractorAnalysis": {
+          "0": "25 years is the minimum age for Lok Sabha and Vidhan Sabha (MLA).",
+          "1": "30 years is the minimum age for Rajya Sabha and Vidhan Parishad (MLC).",
+          "3": "40 years is not a constitutional qualification age in India."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_age_qualification",
+          "trapCategory": "age_bracket_confusion",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_03_governor_powers_discretion",
+    "subtopicTitle": "Powers, Pardoning Authority (Art 161) & Constitutional Discretion of the Governor",
+    "constitutionalAnchor": {
+      "articles": "Articles 161, 162, 163, 166",
+      "part": "Part VI"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Governor exercises executive, legislative, financial, and judicial powers within the state sphere. The Governor has explicit constitutional discretion under Article 163, but lacks military, diplomatic, and court-martial pardoning powers.",
+      "highYieldFacts": [
+        "Article 161: Pardoning power for offenses against laws relating to matters within the State's executive power.",
+        "Article 161 vs 72: Governor CANNOT pardon a death sentence (can only suspend, remit, or commute); President has sole authority to grant absolute pardon for death sentences.",
+        "Article 163: Explicitly recognizes the Governor's discretionary sphere; the Governor's decision on whether an action falls within his/her discretion is final.",
+        "Article 166: All executive actions of the State Government are expressed to be taken in the name of the Governor.",
+        "Powers NOT vested in the Governor: Diplomatic powers, military command, and writ-issuing authority (reserved for Supreme Court under Art 32 and High Courts under Art 226)."
+      ],
+      "exceptionsAndTraps": [
+        "The Governor cannot grant an absolute pardon for death penalties, even under state law.",
+        "The President has no explicit constitutional discretion in Article 74, whereas the Governor has explicit textual discretion under Article 163(1)-(2)."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_03_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RPF CONSTABLE 12/03/2025 (Afternoon)",
+        "questionText": "Which of the following powers does the Governor of a State NOT possess?",
+        "options": [
+          "Legislative powers",
+          "Diplomatic powers",
+          "Financial powers",
+          "Executive powers"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Diplomatic powers are exclusive to the President of India and the Union Government under the Union List.",
+        "distractorAnalysis": {
+          "0": "The Governor summons sessions and gives assent to bills (Arts 174, 200).",
+          "2": "The Governor causes the budget to be laid and recommends money bills (Arts 202, 207).",
+          "3": "Executive power is vested in the Governor under Article 154."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_excluded_powers",
+          "trapCategory": "union_vs_state_power_leakage",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_03_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Article 161 vs Article 72)",
+        "questionText": "Spot the FALSE statement regarding the pardoning powers under the Indian Constitution:",
+        "options": [
+          "The President can pardon punishments or sentences inflicted by a Court Martial.",
+          "The Governor can pardon, remit, or commute sentences for offenses against state laws.",
+          "The Governor has the power to grant an absolute pardon in cases of death sentences.",
+          "The Governor can suspend, remit, or commute a sentence of death."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "The President is the sole authority with the power to grant an absolute pardon for a death sentence (Article 72). The Governor cannot grant an absolute pardon for death.",
+        "distractorAnalysis": {
+          "0": "Article 72(1)(a) grants the President exclusive court-martial pardoning powers.",
+          "1": "Article 161 covers offenses against laws within state executive power.",
+          "3": "Under Article 161, the Governor can suspend, remit, or commute a death penalty."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "pardoning_power_death_sentence",
+          "trapCategory": "pardon_vs_commute_distinction",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_03_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "CSE – 2025",
+        "questionText": "Assertion (A): The Governor of a State enjoys explicit constitutional discretion under the text of the Constitution.\nReason (R): Article 163(1) provides for a Council of Ministers to aid and advise the Governor except in so far as he is required to exercise functions in his discretion.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Unlike Article 74 (which contains no discretionary clause for the President), Article 163 explicitly creates constitutional discretion for the Governor.",
+        "distractorAnalysis": {
+          "1": "R directly proves A by citing the exact constitutional phrasing.",
+          "2": "R is textually accurate per Article 163(1).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "constitutional_discretion_art163",
+          "trapCategory": "president_vs_governor_discretion",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_03_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC CPO 29/06/2024 (1st shift)",
+        "questionText": "Under Article ________ of the Constitution, all executive action of the Government of a State shall be expressed to be taken in the name of the Governor.",
+        "options": [
+          "163(1)",
+          "164(1)",
+          "165(1)",
+          "166(1)"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Article 166(1) requires all executive actions of a State Government to be formally taken in the name of the Governor.",
+        "distractorAnalysis": {
+          "0": "Article 163(1) deals with Council of Ministers aiding and advising the Governor.",
+          "1": "Article 164(1) deals with the appointment of the CM and Ministers.",
+          "2": "Article 165(1) deals with the appointment of the Advocate General."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "executive_orders_governor_name_art166",
+          "trapCategory": "subclause_indexing_trap",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_04_cm_and_com",
+    "subtopicTitle": "Chief Minister & State Council of Ministers: Appointment, Size Cap & Responsibility",
+    "constitutionalAnchor": {
+      "articles": "Articles 163, 164, 167",
+      "part": "Part VI",
+      "amendments": "91st CAA 2003, 69th CAA 1991"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Chief Minister is the real (de facto) executive leader of the state. The Governor appoints the CM and, on the CM's advice, appoints other ministers. The Council of Ministers is collectively responsible solely to the Legislative Assembly. By the 91st Amendment (2003), the total number of ministers is capped at 15% of the Assembly's strength (minimum 12).",
+      "highYieldFacts": [
+        "Article 164(1): CM is appointed by the Governor; Ministers are appointed on the advice of the CM.",
+        "Article 164(1A) [91st CAA 2003]: Council size cannot exceed 15% of the total strength of the Legislative Assembly (minimum 12).",
+        "Article 164(2): Council of Ministers is collectively responsible to the State Legislative Assembly (Vidhan Sabha) only.",
+        "Article 164(4): A non-legislator minister must obtain election to either House within 6 consecutive months or vacate office.",
+        "Article 167: Duties of CM to inform the Governor of all cabinet decisions and administrative affairs.",
+        "Exception for Delhi (Art 239AA): Council of Ministers is capped at 10% (max 7 ministers) under the 69th CAA 1991."
+      ],
+      "exceptionsAndTraps": [
+        "Collective responsibility is strictly to the Legislative Assembly (Vidhan Sabha), not to the Legislative Council or the Governor.",
+        "The 15% cap is calculated on the strength of the Legislative Assembly only, ignoring the Legislative Council."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_04_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RRB NTPC UG 22/08/2025 (Afternoon)",
+        "questionText": "According to constitutional provisions, what is the maximum permissible size of a State Council of Ministers, including the Chief Minister?",
+        "options": [
+          "10% of the total strength of the Legislative Assembly",
+          "No specific limit is defined",
+          "15% of the total strength of the Legislative Assembly",
+          "20% of the total strength of the Legislative Assembly"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 164(1A), inserted by the 91st Constitutional Amendment Act (2003), caps the total number of ministers at 15% of the Legislative Assembly's strength.",
+        "distractorAnalysis": {
+          "0": "10% applies specifically to the National Capital Territory of Delhi under Article 239AA.",
+          "1": "A limit was formally introduced in 2003 via the 91st CAA.",
+          "3": "20% is an incorrect figure."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "council_size_cap_91st_caa",
+          "trapCategory": "numerical_percentage_trap",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_04_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Collective Responsibility Target)",
+        "questionText": "Spot the deliberate constitutional ERROR in the following statements:",
+        "options": [
+          "The Chief Minister is appointed by the Governor of the State.",
+          "Ministers hold office during the pleasure of the Governor under Article 164(1).",
+          "The State Council of Ministers is collectively responsible to both Houses of the State Legislature.",
+          "A Minister who is not an MLA or MLC for six consecutive months ceases to be a Minister."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Under Article 164(2), the Council of Ministers is collectively responsible ONLY to the Legislative Assembly (Vidhan Sabha), not to both Houses.",
+        "distractorAnalysis": {
+          "0": "Article 164(1) explicitly establishes gubernatorial appointment of the CM.",
+          "1": "Individual responsibility to the Governor is enshrined in Article 164(1).",
+          "3": "Article 164(4) specifies the 6-month non-member tenure limit."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "collective_responsibility_assembly_only",
+          "trapCategory": "target_house_confusion",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_04_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "Conceptual Drill (Delhi Council Size Exception)",
+        "questionText": "Assertion (A): The Council of Ministers in the National Capital Territory of Delhi cannot exceed 7 members.\nReason (R): Article 239AA limits the size of Delhi's Council of Ministers to 10% of its 70-member Legislative Assembly.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Delhi has a 70-member assembly; 10% of 70 is 7 ministers (including CM) under Article 239AA(4), making R the precise mathematical and legal explanation of A.",
+        "distractorAnalysis": {
+          "1": "R directly computes and provides the legal basis for the number in A.",
+          "2": "R is factually and mathematically correct.",
+          "3": "A is factually correct."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "delhi_council_percentage_art239aa",
+          "trapCategory": "special_territory_exception",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_04_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "RPF CONSTABLE 10/03/2025 (Evening)",
+        "questionText": "Article ________ of the Constitution of India defines the duties of the Chief Minister in furnishing information to the Governor.",
+        "options": [
+          "163",
+          "164",
+          "167",
+          "168"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 167 outlines the duties of the Chief Minister regarding communication of decisions to the Governor.",
+        "distractorAnalysis": {
+          "0": "Article 163 deals with Council of Ministers aiding the Governor.",
+          "1": "Article 164 deals with other provisions as to Ministers.",
+          "3": "Article 168 deals with the constitution of State Legislatures."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "duties_of_cm_art167",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_05_advocate_general",
+    "subtopicTitle": "Advocate General for the State: Qualifications, Duties & Legislative Rights",
+    "constitutionalAnchor": {
+      "articles": "Articles 165 & 177",
+      "part": "Part VI"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Advocate General is the highest law officer in the state, analogous to the Attorney General of India. Appointed by the Governor, the candidate must be qualified to be a High Court Judge. The Advocate General can participate in legislative proceedings and committees, but has no right to vote.",
+      "highYieldFacts": [
+        "Article 165(1): Appointed by the Governor; must be qualified to be a High Court Judge (10 years judicial office or 10 years HC advocate).",
+        "Article 165(3): Holds office during the pleasure of the Governor; remuneration is fixed by the Governor (not the legislature).",
+        "Article 177: Has the right to speak and participate in both Houses of the State Legislature and any committee he is named a member of.",
+        "NO Right to Vote: Article 177 expressly denies the right to vote in legislative proceedings.",
+        "+89 Mapping: Art 76 (Attorney General) + 89 = Art 165; Art 88 (Rights in Parliament) + 89 = Art 177."
+      ],
+      "exceptionsAndTraps": [
+        "Remuneration is determined by the Governor, NOT by the State Legislature.",
+        "The Advocate General can participate in any House or committee, but CANNOT vote."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_05_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "SSC CPO 28/06/2024 (1st shift)",
+        "questionText": "Which Article of the Indian Constitution mentions the right of the Advocate-General of a state to speak in the State Legislature?",
+        "options": [
+          "Article 183",
+          "Article 179",
+          "Article 177",
+          "Article 181"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 177 grants Ministers and the Advocate General the right to speak and take part in legislative proceedings without the right to vote.",
+        "distractorAnalysis": {
+          "0": "Article 183 deals with vacation, resignation, and removal of the Council Chairman.",
+          "1": "Article 179 deals with vacation, resignation, and removal of the Speaker.",
+          "3": "Article 181 deals with the Speaker not presiding during removal proceedings."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "advocate_general_speech_rights_art177",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_05_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Remuneration & Voting)",
+        "questionText": "Find the statement containing an INCORRECT provision regarding the Advocate General for the State:",
+        "options": [
+          "He/she must possess the qualifications required to be appointed a High Court Judge.",
+          "His/her remuneration is determined by the State Legislature by law under Article 165.",
+          "He/she holds office during the pleasure of the Governor.",
+          "He/she has the right of audience in all courts within the State."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Under Article 165(3), remuneration is determined by the Governor, NOT by the State Legislature.",
+        "distractorAnalysis": {
+          "0": "Article 165(1) requires HC judge qualification standards.",
+          "2": "Article 165(3) specifies tenure is at the pleasure of the Governor.",
+          "3": "The Advocate General has right of audience before all courts in the State."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "advocate_general_remuneration_authority",
+          "trapCategory": "salary_fixing_authority",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_05_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "BPSC PRE - 2025",
+        "questionText": "Assertion (A): The Advocate General of a State can participate in proceedings of a joint sitting or committee of the State Legislature but cannot cast a vote.\nReason (R): Article 177 explicitly bars non-members exercising rights of audience from voting on any bill or resolution.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Article 177 gives the Advocate General speaking and participation rights in legislative proceedings, but explicitly withholds voting rights.",
+        "distractorAnalysis": {
+          "1": "R directly provides the constitutional rule barring voting under A.",
+          "2": "R is accurate per Article 177 text.",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "advocate_general_no_vote_art177",
+          "trapCategory": "legislative_privilege_scope",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_05_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC GD 13/02/2025 (Evening)",
+        "questionText": "To be appointed as the Advocate General of a State under Article 165, a person must have practiced as an advocate in a High Court for at least ________ years.",
+        "options": [
+          "5",
+          "7",
+          "10",
+          "15"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Qualifications match a High Court Judge under Article 217: 10 years of judicial office or 10 years as an advocate in a High Court.",
+        "distractorAnalysis": {
+          "0": "5 years is the minimum tenure as a High Court judge required to become a Supreme Court judge.",
+          "1": "7 years is the practice period required for appointment as a District Judge (Art 233).",
+          "3": "15 years is not a constitutional qualification threshold for Indian judiciary posts."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "advocate_general_qualifications",
+          "trapCategory": "judicial_tenure_qualifications",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_06_state_legislature_structure",
+    "subtopicTitle": "State Legislature: Bicameral States, Creation & Abolition of Councils",
+    "constitutionalAnchor": {
+      "articles": "Articles 168 & 169",
+      "part": "Part VI",
+      "amendments": "J&K Reorganisation Act 2019"
+    },
+    "concept": {
+      "plainEnglishExplanation": "State legislatures consist of the Governor and the Legislative Assembly (Vidhan Sabha), plus a Legislative Council (Vidhan Parishad) in 6 bicameral states. Parliament can create or abolish a Legislative Council by simple majority if the State Assembly passes a resolution by special majority under Article 169.",
+      "highYieldFacts": [
+        "Article 168: Identifies the 6 bicameral states: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, Uttar Pradesh (Mnemonic: KUMBAT).",
+        "Union Territories with Assemblies: Exactly 3 out of 8 UTs have legislatures: Delhi, Puducherry, Jammu & Kashmir.",
+        "Article 169 Resolution in Assembly: Requires a Special Majority (majority of total membership + 2/3 of members present and voting).",
+        "Article 169 Law in Parliament: Requires a Simple Majority.",
+        "Article 169(3): An Act creating or abolishing a Council is NOT considered a Constitutional Amendment under Article 368."
+      ],
+      "exceptionsAndTraps": [
+        "Article 169 requires a Special Majority in the State Assembly, but only a Simple Majority in Parliament.",
+        "Creation/abolition of a Council does not count as a formal Article 368 constitutional amendment."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_06_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RRB NTPC UG 12/08/2025 (Evening)",
+        "questionText": "As of 2025, how many Indian States have a bicameral legislature?",
+        "options": [
+          "Five",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "6 states have bicameral legislatures: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, and Uttar Pradesh.",
+        "distractorAnalysis": {
+          "0": "Five states was true before Telangana's creation in 2014.",
+          "2": "Seven states was true before Jammu & Kashmir's council was abolished in 2019.",
+          "3": "Eight is incorrect."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "bicameral_states_count",
+          "trapCategory": "historical_vs_current_count",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_06_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Article 169 Majorities)",
+        "questionText": "Spot the deliberate FALSE statement regarding Article 169 (Creation/Abolition of Legislative Councils):",
+        "options": [
+          "The Legislative Assembly must pass a resolution by a special majority.",
+          "Parliament passes the law for creation/abolition by a simple majority.",
+          "Such a parliamentary law is deemed an amendment of the Constitution under Article 368.",
+          "The state resolution requires support of 2/3rd of members present and voting."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 169(3) states that no such law passed by Parliament shall be deemed to be an amendment of the Constitution for the purposes of Article 368.",
+        "distractorAnalysis": {
+          "0": "Article 169(1) explicitly mandates a special majority in the Assembly.",
+          "1": "Parliament acts by ordinary legislative simple majority.",
+          "3": "Special majority entails total membership majority + 2/3rd present and voting."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "art169_amendment_status",
+          "trapCategory": "art368_exclusion_trap",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_06_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "Matriculation Level 21/06/2024 (Shift-4)",
+        "questionText": "Assertion (A): The Jammu and Kashmir Legislative Council ceased to exist in October 2019.\nReason (R): The Jammu and Kashmir Reorganisation Act, 2019 bifurcated the state into two Union Territories and abolished its upper chamber.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The J&K Reorganisation Act, 2019 reorganized the state and repealed Section 50 of the J&K Constitution, abolishing the Legislative Council.",
+        "distractorAnalysis": {
+          "1": "R provides the direct statutory vehicle that abolished the Council in A.",
+          "2": "R is historically and legally accurate.",
+          "3": "A is factually true."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "jk_reorganisation_council_abolition",
+          "trapCategory": "recent_reorganisation_facts",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_06_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "IB SA MTS – 2025",
+        "questionText": "Out of the 8 Union Territories in India, exactly ________ have Legislative Assemblies.",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Only 3 UTs (Delhi, Puducherry, and Jammu & Kashmir) have Legislative Assemblies; the other 5 do not.",
+        "distractorAnalysis": {
+          "0": "2 was true prior to the J&K Reorganisation Act (Delhi and Puducherry).",
+          "2": "4 is incorrect.",
+          "3": "5 is the number of UTs WITHOUT a legislative assembly."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "ut_assemblies_count",
+          "trapCategory": "ut_governance_numbers",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_07_composition_assemblies_councils",
+    "subtopicTitle": "Composition & Strength of Legislative Assemblies (Art 170) & Councils (Art 171)",
+    "constitutionalAnchor": {
+      "articles": "Articles 170 & 171",
+      "part": "Part VI",
+      "amendments": "104th CAA 2019, 106th CAA 2023"
+    },
+    "concept": {
+      "plainEnglishExplanation": "Legislative Assemblies have 60 to 500 members directly elected from territorial constituencies (with constitutional exceptions for small states like Sikkim with 32). Legislative Councils are limited to a maximum of 1/3rd of the Assembly's strength (minimum 40), elected via a 5-tier mechanism.",
+      "highYieldFacts": [
+        "Article 170: Assembly strength is 60 to 500 members.",
+        "Assembly Exceptions: Sikkim (32 - lowest in India), Goa (30), Arunachal Pradesh (30), Mizoram (40), Nagaland (46), Puducherry UT (30).",
+        "Article 171: Council strength is maximum 1/3rd of Assembly strength; minimum 40 members.",
+        "Council 5-Tier Election: 1/3rd by local authorities; 1/12th by graduates (3 yrs); 1/12th by teachers (3 yrs); 1/3rd by MLAs; 1/6th nominated by Governor.",
+        "Governor Nomination Fields (LASCS): Literature, Science, Art, Co-operative movement, Social service ('Co-operative movement' is unique to Councils and absent from Rajya Sabha).",
+        "104th CAA 2019: Discontinued nomination of Anglo-Indians under Article 333.",
+        "106th CAA 2023: 1/3rd reservation for women in Lok Sabha, State Legislative Assemblies, and Delhi Assembly (does NOT apply to Legislative Councils or Rajya Sabha)."
+      ],
+      "exceptionsAndTraps": [
+        "The 'Co-operative movement' field is listed for Governor nominations to the Council (Art 171), but NOT for Presidential nominations to the Rajya Sabha (Art 80).",
+        "The 106th CAA (Women's Reservation) applies to Legislative Assemblies, NOT Legislative Councils."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_07_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RPF CONSTABLE 05/03/2025 (Afternoon)",
+        "questionText": "Which of the following states has the lowest legislative assembly strength of 32 members?",
+        "options": [
+          "Mizoram",
+          "Arunachal Pradesh",
+          "Goa",
+          "Sikkim"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Sikkim has the lowest Legislative Assembly strength at 32 members under special provisions of Article 371F.",
+        "distractorAnalysis": {
+          "0": "Mizoram has 40 seats.",
+          "1": "Arunachal Pradesh has 30 seats.",
+          "2": "Goa has 30 seats."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "lowest_assembly_strength_sikkim",
+          "trapCategory": "state_exception_numbers",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_07_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Nomination Fields Art 171 vs Art 80)",
+        "questionText": "Which field of nomination is available to the Governor under Article 171 for Legislative Councils, but NOT to the President under Article 80 for Rajya Sabha?",
+        "options": [
+          "Literature",
+          "Art",
+          "Co-operative Movement",
+          "Social Service"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 171 includes 'Co-operative Movement' alongside Literature, Science, Art, and Social Service. Article 80 (Rajya Sabha) lists only Literature, Science, Art, and Social Service.",
+        "distractorAnalysis": {
+          "0": "Literature is present in both Article 80 and Article 171.",
+          "1": "Art is present in both Article 80 and Article 171.",
+          "3": "Social Service is present in both Article 80 and Article 171."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "nomination_fields_lascs_vs_lass",
+          "trapCategory": "council_vs_rajya_sabha_nomination",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_07_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "CDS – II – 2025",
+        "questionText": "Assertion (A): The 106th Constitutional Amendment Act, 2023 reserves one-third of seats for women in State Legislative Assemblies, but not in State Legislative Councils.\nReason (R): State Legislative Councils are indirectly elected and non-dissoluble chambers where constitutional reservations for SC/ST and women do not apply.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Article 332A (inserted by the 106th CAA) applies only to directly elected Assemblies. R correctly explains that upper chambers (Councils and Rajya Sabha) have no statutory or constitutional quotas.",
+        "distractorAnalysis": {
+          "1": "R directly provides the institutional reasoning behind A.",
+          "2": "R is a correct description of upper chamber structures in India.",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "106th_caa_women_reservation_scope",
+          "trapCategory": "amendment_scope_limitation",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_07_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC GD 12/02/2025 (Afternoon)",
+        "questionText": "Under Article 171(3)(e), the Governor nominates ________ of the total members of the State Legislative Council.",
+        "options": [
+          "1/3rd",
+          "1/6th",
+          "1/12th",
+          "1/10th"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "1/6th of Council members are nominated by the Governor from fields of Literature, Science, Art, Co-operative Movement, and Social Service.",
+        "distractorAnalysis": {
+          "0": "1/3rd is elected by local bodies and 1/3rd by MLAs.",
+          "2": "1/12th is elected by graduates and 1/12th by teachers.",
+          "3": "1/10th is the standard parliamentary quorum fraction."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "council_composition_fractions",
+          "trapCategory": "fraction_memorisation",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_08_tenure_qualifications_disqualifications",
+    "subtopicTitle": "Duration, Qualifications, Disqualifications (Art 191) & ECI Role (Art 192)",
+    "constitutionalAnchor": {
+      "articles": "Articles 172, 173, 190, 191, 192",
+      "part": "Part VI",
+      "amendments": "RPA 1951, 10th Schedule (52nd CAA 1985)"
+    },
+    "concept": {
+      "plainEnglishExplanation": "Legislative Assemblies serve for 5 years unless dissolved earlier. Legislative Councils are permanent bodies where 1/3rd of members retire every 2 years (6-year tenure). Minimum age is 25 for Assembly and 30 for Council. Disqualifications under Article 191 are decided by the Governor on the binding opinion of the Election Commission of India.",
+      "highYieldFacts": [
+        "Article 172: Assembly term is 5 years; Council is a permanent body (1/3rd members retire every 2nd year; individual term 6 years).",
+        "Article 173: Minimum age: 25 years for Legislative Assembly (MLA); 30 years for Legislative Council (MLC).",
+        "Article 191: Grounds for disqualification: Office of profit under GoI/State, unsound mind, insolvent, non-citizen, disqualified under RPA 1951.",
+        "Article 192: The Governor decides disqualifications under Article 191 after obtaining the binding opinion of the Election Commission of India (ECI).",
+        "Tenth Schedule Exception: Defection disqualification is decided by the Speaker (Assembly) or Chairman (Council), NOT the Governor."
+      ],
+      "exceptionsAndTraps": [
+        "The Governor decides disqualifications under Article 191 (on ECI advice), while the Speaker/Chairman decides Anti-Defection cases under the 10th Schedule.",
+        "Assembly minimum age is 25 years; Council minimum age is 30 years."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_08_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "NDA – I – 2024",
+        "questionText": "Under Article 191 of the Constitution of India, a person shall be disqualified for being chosen as, and for being, a member of the Legislative Assembly or Legislative Council of a state if the person holds any office of profit under:\n1. the Government of India.\n2. any State Government.\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 191(1)(a) explicitly disqualifies any person holding an office of profit under either the Government of India or any State Government.",
+        "distractorAnalysis": {
+          "0": "Holding an office of profit under a State Government also triggers disqualification.",
+          "1": "Holding an office of profit under the Union Government also triggers disqualification.",
+          "3": "Both entities are constitutionally barred."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "office_of_profit_art191",
+          "trapCategory": "jurisdiction_scope",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_08_02",
+        "drillType": "error_trap",
+        "sourceExam": "SSC GD 19/02/2025 (Afternoon)",
+        "questionText": "Spot the deliberate ERROR regarding the decision-making authority for disqualification of state legislators:",
+        "options": [
+          "Questions of disqualification under Article 191 are decided by the Governor.",
+          "The Governor must obtain the opinion of the Election Commission of India and act according to such opinion.",
+          "Questions of disqualification arising from defection under the Tenth Schedule are decided by the Governor.",
+          "The opinion of the Election Commission under Article 192 is binding on the Governor."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Disqualifications under the Tenth Schedule (Anti-Defection Law) are decided by the Speaker of the Assembly or Chairman of the Council, NOT the Governor.",
+        "distractorAnalysis": {
+          "0": "Article 192(1) explicitly vests this power in the Governor.",
+          "1": "Article 192(2) requires the Governor to obtain and act on ECI opinion.",
+          "3": "The Supreme Court in Brundaban Nayak (1965) affirmed that ECI's opinion under Art 192 is binding."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "disqualification_authority_art192_vs_tenth_schedule",
+          "trapCategory": "adjudicating_authority_trap",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_08_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "SSC CGL 19/07/2023 (3rd shift)",
+        "questionText": "Assertion (A): The Legislative Council of a State is not subject to dissolution.\nReason (R): Under Article 172(2), one-third of the members of the Legislative Council retire every second year.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The staggered retirement cycle of 1/3rd members every 2 years makes the Legislative Council a continuing, permanent body that never dissolves.",
+        "distractorAnalysis": {
+          "1": "R directly provides the constitutional mechanism that prevents dissolution in A.",
+          "2": "R is textually correct under Article 172(2).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "council_permanency_art172",
+          "trapCategory": "institutional_mechanics",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_08_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "Higher Secondary 25/06/2024 (Shift-4)",
+        "questionText": "To become a member of the State Legislative Assembly (Vidhan Sabha), a candidate must have attained a minimum age of ________ years.",
+        "options": [
+          "21",
+          "25",
+          "30",
+          "35"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Article 173(b) fixes the minimum age at 25 years for the Legislative Assembly and 30 years for the Legislative Council.",
+        "distractorAnalysis": {
+          "0": "21 years is the minimum age to contest Panchayat and Municipality elections.",
+          "2": "30 years is required for the Legislative Council (MLC) and Rajya Sabha.",
+          "3": "35 years is required for the Governor and President."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "mla_minimum_age_art173",
+          "trapCategory": "age_bracket_confusion",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_09_officers_sessions_quorum",
+    "subtopicTitle": "Presiding Officers, Sessions, Quorum (Art 189) & Governor's Special Address",
+    "constitutionalAnchor": {
+      "articles": "Articles 174–176, 178–187, 189",
+      "part": "Part VI"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Legislative Assembly elects a Speaker and Deputy Speaker from among its members. The Governor summons and prorogues sessions (maximum 6-month gap). Quorum is 10 members or 10% of total membership, whichever is greater.",
+      "highYieldFacts": [
+        "Article 174: Governor summons the House(s); maximum interval between sessions cannot exceed 6 months. Governor dissolves the Assembly.",
+        "Article 175 & 176: Governor's right to address/send messages; Special Address at first session after general elections and first session of each year.",
+        "Article 178: Speaker and Deputy Speaker are elected by the Assembly from among its members.",
+        "Article 181: Speaker/Deputy Speaker cannot preside when their removal resolution is under consideration (they can vote in the first instance, but have no casting vote).",
+        "Article 189: Quorum is 10 members OR 1/10th of total membership, whichever is greater. If there is no quorum, the Presiding Officer must adjourn or suspend."
+      ],
+      "exceptionsAndTraps": [
+        "The Chairman of the Legislative Council is an elected member of the Council (MLC), unlike the Rajya Sabha Chairman who is the Vice-President.",
+        "Quorum is '10 members or 1/10th of total membership, whichever is greater', not simply 10%."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_09_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "SSC CPO 27/06/2024 (2nd shift)",
+        "questionText": "Which Article of the Indian Constitution mentions the right of the Governor to address and send messages to the House (or Houses) of the state legislature?",
+        "options": [
+          "Article 171",
+          "Article 175",
+          "Article 172",
+          "Article 176"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Article 175 deals with the Governor's right to address and send messages, while Article 176 covers the Governor's Special Address.",
+        "distractorAnalysis": {
+          "0": "Article 171 deals with the composition of Legislative Councils.",
+          "2": "Article 172 deals with the duration of State Legislatures.",
+          "3": "Article 176 deals specifically with the Special Address at session openings."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_address_messages_art175",
+          "trapCategory": "art175_vs_art176_confusion",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_09_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Quorum Mechanics)",
+        "questionText": "For a state assembly with 40 members (e.g., Goa/Mizoram), what is the minimum quorum required to conduct a valid sitting under Article 189(3)?",
+        "options": [
+          "4 members",
+          "10 members",
+          "15 members",
+          "20 members"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Under Article 189(3), quorum is 10 members OR 1/10th of total membership, whichever is greater. For 40 members, 1/10th is 4, so the threshold defaults to 10 members.",
+        "distractorAnalysis": {
+          "0": "4 members is only 1/10th; the Constitution mandates 'whichever is greater' (minimum 10).",
+          "2": "15 members is not a constitutional figure.",
+          "3": "20 members is half the house."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "quorum_whichever_is_greater_rule",
+          "trapCategory": "small_assembly_quorum_trap",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_09_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "Graduate Level 26/06/2024 (Shift-3)",
+        "questionText": "Assertion (A): When a resolution for the removal of the Speaker of the Legislative Assembly is under consideration, he/she cannot preside over the House.\nReason (R): Under Article 181, the Speaker has the right to speak and take part in proceedings during his removal resolution and may vote in the first instance, but has no casting vote in case of equality of votes.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Article 181 temporarily strips the Speaker of the presiding chair and casting vote to prevent conflict of interest, while allowing participation as an ordinary member.",
+        "distractorAnalysis": {
+          "1": "R provides the procedural and constitutional rationale for A.",
+          "2": "R is textually accurate under Article 181(2).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "speaker_removal_proceedings_art181",
+          "trapCategory": "presiding_officer_privilege",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_09_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "RRB NTPC 12/06/2025 (Evening)",
+        "questionText": "Under Article 174(1) of the Indian Constitution, the period between the last sitting in one session and the date appointed for the first sitting in the next session shall not exceed ________ months.",
+        "options": [
+          "3",
+          "4",
+          "6",
+          "9"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 174(1) mandates that the gap between two legislative sessions cannot exceed 6 months (ensuring at least two sessions per year).",
+        "distractorAnalysis": {
+          "0": "3 months is the maximum delay for a bill in the Council on first transmission.",
+          "1": "4 months is the maximum total delay possible for an ordinary bill in the Council.",
+          "3": "9 months exceeds the constitutional limit."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "session_interval_art174",
+          "trapCategory": "time_limit_confusion",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_10_legislative_procedure_bills",
+    "subtopicTitle": "Legislative Procedure: Ordinary Bills, Money Bills & Asymmetry of Council",
+    "constitutionalAnchor": {
+      "articles": "Articles 196–199",
+      "part": "Part VI"
+    },
+    "concept": {
+      "plainEnglishExplanation": "The Legislative Assembly has overwhelming supremacy over the Legislative Council. Unlike Parliament, there is no provision for a joint sitting in state legislatures. For Ordinary Bills, the Council can delay passage by at most 4 months (3 months on first passage + 1 month on second passage). For Money Bills, the Council can delay for only 14 days.",
+      "highYieldFacts": [
+        "NO Joint Sitting in States: Part VI contains NO provision for joint sittings to resolve deadlocks between Assembly and Council.",
+        "Article 197 Ordinary Bill Delays: Council can withhold for 3 months in the first instance. If re-passed by Assembly, Council can delay for 1 month in the second instance (Total delay = 4 MONTHS). The bill then becomes law.",
+        "Bills Originating in Council: If rejected by the Assembly, the bill lapses immediately.",
+        "Article 198 Money Bills: Introduced ONLY in the Assembly with the Governor's recommendation. Council must return within 14 DAYS.",
+        "Article 199: The Speaker of the Legislative Assembly has final authority to certify whether a bill is a Money Bill."
+      ],
+      "exceptionsAndTraps": [
+        "There are NO joint sittings for State Legislatures under any circumstances.",
+        "The Legislative Council cannot kill a bill passed by the Assembly; it can only delay it for up to 4 months."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_10_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "SSC CPO 28/06/2024 (3rd shift)",
+        "questionText": "Which Article of the Indian Constitution mentions the salaries and allowances of members of the Legislative Assembly and Legislative Council?",
+        "options": [
+          "Article 195",
+          "Article 199",
+          "Article 198",
+          "Article 194"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Article 195 provides for salaries and allowances of MLAs and MLCs.",
+        "distractorAnalysis": {
+          "1": "Article 199 defines Money Bills.",
+          "2": "Article 198 details special procedures regarding Money Bills.",
+          "3": "Article 194 outlines the powers and privileges of Houses of Legislatures."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "mla_salaries_art195",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_10_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (No Joint Sitting in States)",
+        "questionText": "Identify the statement containing a deliberate constitutional ERROR regarding deadlocks on Ordinary Bills in State Legislatures:",
+        "options": [
+          "If the Council rejects an ordinary bill passed by the Assembly, the Governor can summon a joint sitting of both Houses.",
+          "The Legislative Council can delay an Ordinary Bill passed by the Assembly for a maximum period of 4 months.",
+          "If an Ordinary Bill originating in the Council is rejected by the Assembly, the bill immediately lapses.",
+          "A bill passed a second time by the Assembly is deemed passed by both Houses after 1 month in the Council."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "There is NO provision for a joint sitting of the State Legislature under the Indian Constitution (Article 108 applies only to Parliament).",
+        "distractorAnalysis": {
+          "1": "Article 197 sets the maximum cumulative delay at 4 months (3 + 1).",
+          "2": "Council-originated bills die upon rejection by the Assembly.",
+          "3": "Article 197(2) deems the bill passed after 1 month upon second transmission."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "no_joint_sitting_in_state_legislature",
+          "trapCategory": "parliament_analogy_trap",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_10_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "Conceptual Drill (Article 198 Money Bill Procedure)",
+        "questionText": "Assertion (A): The Legislative Council has no power to amend or reject a Money Bill passed by the Legislative Assembly.\nReason (R): Under Article 198, if a Money Bill is not returned by the Council within 14 days, it is deemed to have been passed by both Houses in its original form.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Council cannot amend a Money Bill (it can only recommend amendments) and cannot hold it past 14 days, establishing the Assembly's financial supremacy.",
+        "distractorAnalysis": {
+          "1": "R directly provides the procedural basis for A.",
+          "2": "R is textually accurate per Article 198(5).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "money_bill_14_day_rule_art198",
+          "trapCategory": "financial_asymmetry",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_10_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "Conceptual Drill (Ordinary Bill 1st Delay)",
+        "questionText": "When an Ordinary Bill passed by the Legislative Assembly is transmitted to the Legislative Council for the first time, the Council can delay it for a maximum period of ________ months.",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Under Article 197(1)(b), the Council can delay a bill for up to 3 months in the first instance, and 1 month in the second instance.",
+        "distractorAnalysis": {
+          "0": "1 month is the maximum delay on the second transmission.",
+          "2": "4 months is the total combined maximum delay (3 + 1).",
+          "3": "6 months is the parliamentary deadlock duration under Article 108."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "ordinary_bill_first_delay_period",
+          "trapCategory": "time_limit_confusion",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_11_governor_assent_and_ordinance",
+    "subtopicTitle": "Governor's Assent (Art 200), President's Reservation (Art 201) & Ordinances (Art 213)",
+    "constitutionalAnchor": {
+      "articles": "Articles 200, 201, 213",
+      "part": "Part VI",
+      "amendments": "D.C. Wadhwa (1987), State of TN (2023)"
+    },
+    "concept": {
+      "plainEnglishExplanation": "When a bill passes the state legislature, the Governor can give assent, withhold assent, return it for reconsideration (must assent if re-passed), or reserve it for the President. Under Article 213, the Governor can promulgate ordinances during legislative recess (maximum lifespan: 6 months + 6 weeks). Successive re-promulgation of ordinances without legislative approval is unconstitutional (D.C. Wadhwa case).",
+      "highYieldFacts": [
+        "Article 200 Governor's Options: Give assent, withhold assent, return for reconsideration, or reserve for the President.",
+        "Compulsory Reservation: Governor MUST reserve any bill that endangers the constitutional position of the High Court.",
+        "Article 201: If the legislature re-passes a reserved bill, the President is NOT bound to assent (unlike the Governor under Art 200).",
+        "Article 213: Governor's Ordinance Power: Promulgated during recess; must be approved within 6 weeks of reassembly (maximum life = 6 months + 6 weeks).",
+        "D.C. Wadhwa vs State of Bihar (1987): Repeated re-promulgation of ordinances without placing them before the legislature is a fraud on the Constitution.",
+        "State of Tamil Nadu vs Governor of TN (2023): Governors cannot indefinitely sit on bills; returning a bill is the only valid route to withhold assent."
+      ],
+      "exceptionsAndTraps": [
+        "If a state legislature re-passes a bill reserved for the President, the President is NOT obligated to assent (unlike the Governor under Article 200).",
+        "Ordinance articles: President is Article 123; Governor is Article 213 (123 + 90 = 213)."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_11_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "CAPF – 2022",
+        "questionText": "The landmark case of D. C. Wadhwa vs. State of Bihar in the Supreme Court is related to which one of the following powers of the Governor?",
+        "options": [
+          "To repromulgate ordinances",
+          "To appoint a Chief Minister",
+          "To grant pardon, etc.",
+          "To revise emoluments and allowances of MLAs"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "D. C. Wadhwa v. State of Bihar (1987) held that successive re-promulgation of ordinances without legislative enactment is unconstitutional.",
+        "distractorAnalysis": {
+          "1": "Appointment of CM cases include S.R. Bommai (1994) and Rameshwar Prasad (2006).",
+          "2": "Pardoning power cases include Maru Ram (1980) and Kehar Singh (1989).",
+          "3": "Salaries are statutory matters governed by state acts under Article 195."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "dc_wadhwa_ordinance_case",
+          "trapCategory": "case_law_mapping",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_11_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Presidential Assent to Reserved Bills)",
+        "questionText": "Spot the deliberate FALSE statement regarding bills reserved for the President under Article 201:",
+        "options": [
+          "The President may direct the Governor to return the bill to the Houses of the State Legislature.",
+          "The State Legislature must reconsider the returned bill within a period of 6 months.",
+          "If the State Legislature re-passes the bill with or without amendment, the President is bound to give assent.",
+          "The Governor must reserve any bill that derogates from the powers of the High Court."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Under Article 201, the President is NOT bound to give assent even if the State Legislature re-passes the reserved bill. (This differs from the Governor under Art 200, who is bound to assent upon re-passage).",
+        "distractorAnalysis": {
+          "0": "Article 201 expressly empowers the President to direct return.",
+          "1": "Article 201 prescribes a 6-month reconsideration window for the State Legislature.",
+          "3": "The second proviso to Article 200 makes High Court-related reservation mandatory."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "presidential_assent_binding_status_art201",
+          "trapCategory": "governor_vs_president_assent_trap",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_11_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "RRB NTPC UG 19/08/2025 (Morning)",
+        "questionText": "Assertion (A): An ordinance promulgated by the Governor ceases to operate upon the expiration of six weeks from the reassembly of the State Legislature.\nReason (R): Article 213(2) mandates that every ordinance must be laid before the Legislative Assembly (and Council, if any) and approved to continue as law.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Ordinances are temporary executive legislation designed for recess and expire 6 weeks post-reassembly unless ratified by the legislature.",
+        "distractorAnalysis": {
+          "1": "R directly provides the statutory requirement underlying the 6-week expiry in A.",
+          "2": "R is textually accurate per Article 213(2)(a).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "ordinance_six_weeks_rule_art213",
+          "trapCategory": "lifespan_calculation",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_11_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC CHSL 15/03/2023 (4th Shift)",
+        "questionText": "Under Article ________ of the Indian Constitution, the Governor is empowered to promulgate ordinances during the recess of the State Legislature.",
+        "options": [
+          "123",
+          "213",
+          "214",
+          "200"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Article 213 empowers the Governor to promulgate ordinances. (Article 123 applies to the President).",
+        "distractorAnalysis": {
+          "0": "Article 123 governs the President's ordinance-making power.",
+          "2": "Article 214 provides for High Courts in States.",
+          "3": "Article 200 governs Gubernatorial assent to bills."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "governor_ordinance_art213",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_12_financial_procedure_and_budget",
+    "subtopicTitle": "Financial Procedure, State Budget (Art 202) & Grants (Arts 203–207)",
+    "constitutionalAnchor": {
+      "articles": "Articles 202–207",
+      "part": "Part VI"
+    },
+    "concept": {
+      "plainEnglishExplanation": "State financial procedure mirrors parliamentary budgeting. The Governor causes the Annual Financial Statement (State Budget) to be presented under Article 202. Demands for grants and money bills require prior recommendation of the Governor and are voted upon exclusively by the Legislative Assembly.",
+      "highYieldFacts": [
+        "Article 202: Annual Financial Statement (Budget) is laid before the legislature by order of the Governor.",
+        "Charged vs Voted: Salaries and allowances of HC Judges and the Governor are charged upon the State Consolidated Fund (discussed, but not voted upon).",
+        "Pensions Trap: High Court judges' SALARIES are charged on the State Consolidated Fund (Art 202), but their PENSIONS are charged on the Consolidated Fund of India (Art 112).",
+        "Article 203: Demands for Grants are submitted exclusively to the Legislative Assembly with the Governor's recommendation.",
+        "Article 204: No money can be withdrawn from the State Consolidated Fund without an Appropriation Act.",
+        "Article 267(2): The Governor administers the State Contingency Fund to meet unforeseen expenditures pending legislative approval."
+      ],
+      "exceptionsAndTraps": [
+        "High Court Judges' salaries come from the State Consolidated Fund, but their pensions come from the Union Consolidated Fund.",
+        "The Legislative Council cannot vote on Demands for Grants; voting is exclusive to the Assembly."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_12_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RRB NTPC UG 08/09/2025 (Afternoon)",
+        "questionText": "Which of the following financial powers is NOT vested in the Governor of a state?",
+        "options": [
+          "Presenting the State Budget to the Legislature",
+          "Administering the State Contingency Fund",
+          "Giving assent to Money Bills",
+          "Independently sanctioning or levying taxes"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Under Article 265, no tax can be levied or collected except by authority of law passed by the legislature. The Governor cannot independently sanction or levy taxes.",
+        "distractorAnalysis": {
+          "0": "Article 202 mandates the Governor cause the budget to be laid.",
+          "1": "Article 267(2) places the State Contingency Fund under the Governor's custody.",
+          "2": "Article 200 authorizes the Governor to give assent to Money Bills."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "taxation_authority_art265",
+          "trapCategory": "executive_vs_legislative_financial_power",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_12_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (High Court Salaries vs Pensions)",
+        "questionText": "Spot the deliberate ERROR regarding expenditures charged on Consolidated Funds:",
+        "options": [
+          "The salaries and allowances of High Court Judges are charged on the Consolidated Fund of the State.",
+          "The pensions of High Court Judges are charged on the Consolidated Fund of India.",
+          "The pensions of High Court Judges are charged on the Consolidated Fund of the State.",
+          "The emoluments and allowances of the Governor are charged on the Consolidated Fund of the State."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Under Article 112(3)(d)(iii), pensions of High Court judges are charged on the Consolidated Fund of India (because judges may serve across multiple High Courts), while their active salaries are charged on the State Consolidated Fund under Article 202(3)(d).",
+        "distractorAnalysis": {
+          "0": "Article 202(3)(d) charges active salaries on the State Consolidated Fund.",
+          "1": "Article 112(3)(d)(iii) explicitly charges HC judge pensions on the Union.",
+          "3": "Article 202(3)(a) charges gubernatorial emoluments on the State."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "hc_judges_salaries_vs_pensions_charge",
+          "trapCategory": "charged_expenditure_fund_split",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_12_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "Conceptual Drill (Demands for Grants Voting)",
+        "questionText": "Assertion (A): The Legislative Council has no power to vote on Demands for Grants.\nReason (R): Under Article 203(2), Demands for Grants are submitted exclusively to the Legislative Assembly, which has the sole power to assent, refuse, or reduce grants.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Financial grants and supply voting are exclusive to the directly elected lower house (Assembly) under Article 203(2).",
+        "distractorAnalysis": {
+          "1": "R directly provides the constitutional rule establishing A.",
+          "2": "R accurately cites Article 203(2).",
+          "3": "A is factually accurate."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "demands_for_grants_assembly_monopoly",
+          "trapCategory": "financial_asymmetry",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_12_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "Conceptual Drill (State Budget Article)",
+        "questionText": "Under Article ________ of the Indian Constitution, the Governor causes the Annual Financial Statement of the State to be laid before the Legislature.",
+        "options": [
+          "112",
+          "200",
+          "202",
+          "204"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Article 202 deals with the State Annual Financial Statement (+90 rule: Art 112 Union Budget + 90 = Art 202).",
+        "distractorAnalysis": {
+          "0": "Article 112 is the Union Budget (Annual Financial Statement).",
+          "1": "Article 200 is Gubernatorial assent to bills.",
+          "3": "Article 204 deals with Appropriation Bills in the State Legislature."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "state_budget_art202",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  },
+  {
+    "chunkId": "state_polity_13_procedure_language_immunities_uts",
+    "subtopicTitle": "Legislative Procedure, Language (Art 210), Judicial Bar (Art 212) & NCT of Delhi (Art 239AA)",
+    "constitutionalAnchor": {
+      "articles": "Articles 194, 210, 211, 212, 239AA",
+      "part": "Part VI & Part VIII",
+      "amendments": "69th CAA 1991"
+    },
+    "concept": {
+      "plainEnglishExplanation": "State legislative business is conducted in the official language of the state, Hindi, or English (mother tongue permitted by Presiding Officer). Judicial conduct cannot be discussed in the legislature (Art 211), and courts cannot question legislative proceedings on grounds of procedural irregularity (Art 212). Under Article 239AA (69th CAA), Delhi's Assembly cannot legislate on Police, Public Order, or Land.",
+      "highYieldFacts": [
+        "Article 210: Official state language, Hindi, or English. Presiding officer may permit any member to speak in their mother tongue.",
+        "Article 211: Complete ban on discussing the conduct of any Supreme Court or High Court judge in the discharge of duties.",
+        "Article 212: Courts cannot inquire into legislative proceedings on grounds of alleged procedural irregularities.",
+        "Article 194: Legislative Privileges: Freedom of speech inside the House; immunity from court proceedings for speeches or votes in the legislature.",
+        "Article 239AA (69th CAA 1991 - NCT of Delhi): 70-seat Assembly; Council of Ministers capped at 10% (max 7 ministers).",
+        "Excluded Delhi Subjects: Delhi Assembly CANNOT make laws on Public Order (Entry 1), Police (Entry 2), or Land (Entry 18) of the State List."
+      ],
+      "exceptionsAndTraps": [
+        "Article 212 prevents courts from questioning procedural irregularities, but does NOT prevent judicial review of unconstitutional laws.",
+        "Delhi's Council of Ministers is capped at 10% (not 15%) under Article 239AA."
+      ]
+    },
+    "drills": [
+      {
+        "id": "drill_13_01",
+        "drillType": "direct_pyq",
+        "sourceExam": "RRB NTPC UG 18/08/2025 (Evening) / IB SA MTS 2025",
+        "questionText": "Which of the following subjects is NOT under the legislative competence of the Delhi Legislative Assembly under Article 239AA?",
+        "options": [
+          "Public health",
+          "Electricity",
+          "Public order",
+          "Education"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Under Article 239AA(3)(a), the Delhi Legislative Assembly cannot legislate on three State List entries: Public Order (Entry 1), Police (Entry 2), and Land (Entry 18).",
+        "distractorAnalysis": {
+          "0": "Public health is within Delhi Assembly's legislative competence.",
+          "1": "Electricity is within Delhi Assembly's legislative competence.",
+          "3": "Education is within Delhi Assembly's legislative competence."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "delhi_excluded_subjects_art239aa",
+          "trapCategory": "special_territory_exception",
+          "repetitionWeight": 1
+        }
+      },
+      {
+        "id": "drill_13_02",
+        "drillType": "error_trap",
+        "sourceExam": "Conceptual Drill (Article 212 vs Judicial Review)",
+        "questionText": "Spot the deliberate ERROR regarding parliamentary immunities and judicial restrictions:",
+        "options": [
+          "The validity of any proceedings in a State Legislature cannot be called into question in any court on grounds of procedural irregularity.",
+          "State Legislatures can freely discuss the judicial conduct of a High Court judge during ordinary debate under Article 211.",
+          "A legislator is not liable to any proceedings in any court for anything said or any vote given in the legislature under Article 194.",
+          "The Speaker can permit any member who cannot adequately express themselves in Hindi/English/Official language to address the House in their mother tongue."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Article 211 imposes an absolute prohibition on discussing the judicial conduct of Supreme Court or High Court judges in the State Legislature.",
+        "distractorAnalysis": {
+          "0": "Article 212(1) explicitly bars judicial inquiry into procedural irregularities.",
+          "2": "Article 194(2) grants absolute immunity for speeches and votes within the House.",
+          "3": "Article 210(1) proviso allows mother-tongue address upon presiding officer permission."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "restriction_on_judicial_discussion_art211",
+          "trapCategory": "privilege_vs_restriction_boundary",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_13_03",
+        "drillType": "assertion_reason",
+        "sourceExam": "RRB NTPC 09/06/2025 (Evening)",
+        "questionText": "Assertion (A): The 69th Constitutional Amendment Act, 1991 inserted Article 239AA, creating the National Capital Territory of Delhi with a Legislative Assembly.\nReason (R): The 69th CAA converted the Union Territory of Delhi into a full-fledged State of the Indian Union under Part VI.",
+        "options": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+          "(A) is true, but (R) is false.",
+          "(A) is false, but (R) is true."
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "Assertion (A) is correct. Reason (R) is false because Delhi remains a Union Territory under Part VIII with special constitutional status, not a full state under Part VI.",
+        "distractorAnalysis": {
+          "0": "R is factually and constitutionally false.",
+          "1": "R is false.",
+          "3": "A is true."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "69th_caa_nct_status",
+          "trapCategory": "statehood_vs_nct_ut_status",
+          "repetitionWeight": 2
+        }
+      },
+      {
+        "id": "drill_13_04",
+        "drillType": "cloze_fill",
+        "sourceExam": "SSC CPO 28/06/2024 (2nd shift)",
+        "questionText": "Under Article ________ of the Indian Constitution, the Speaker of the Legislative Assembly or Chairman of the Council may permit any member to address the House in their mother tongue.",
+        "options": [
+          "194",
+          "210",
+          "211",
+          "212"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Article 210 governs language to be used in the State Legislature and contains the mother tongue proviso.",
+        "distractorAnalysis": {
+          "0": "Article 194 covers powers, privileges, and immunities of state legislators.",
+          "2": "Article 211 restricts discussion on judicial conduct.",
+          "3": "Article 212 bars courts from inquiring into legislative proceedings."
+        },
+        "weaknessMetadata": {
+          "testedConceptKey": "legislature_language_mother_tongue_art210",
+          "trapCategory": "article_number_trap",
+          "repetitionWeight": 1
+        }
+      }
+    ]
+  }
+]
